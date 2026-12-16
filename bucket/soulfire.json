@@ -1,5 +1,5 @@
 {
-    "version": "2.10.10",
+    "version": "2.11.0",
     "description": "Advanced Minecraft Server-Stresser Tool",
     "homepage": "https://github.com/AlexProgrammerDE/SoulFire",
     "license": "GPL-3",
@@ -9,8 +9,8 @@
             "java/oraclejdk"
         ]
     },
-    "url": "https://github.com/AlexProgrammerDE/SoulFire/releases/download/2.10.10/SoulFireCLI-2.10.10.jar#/SoulFire.jar",
-    "hash": "0bf0138992b0c539fe14dae58879d967e45389eecd1226a0e99c85bcfb5c2aa1",
+    "url": "https://github.com/AlexProgrammerDE/SoulFire/releases/download/2.11.0/SoulFireCLI-2.11.0.jar#/SoulFire.jar",
+    "hash": "0fab7673e4451082fe66c87f6bf13a081dd184b1ea46fee389cdfb6c9a55a9cf",
     "bin": "soulfire.jar",
     "shortcuts": [
         [
