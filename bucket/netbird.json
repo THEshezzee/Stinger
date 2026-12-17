@@ -1,5 +1,5 @@
 {
-    "version": "0.85.1",
+    "version": "0.85.2",
     "description": "Connect your devices into a single secure private WireGuard®-based mesh network with SSO/MFA and simple access controls.",
     "homepage": "https://netbird.io/",
     "license": "BSD-3-Clause",
@@ -15,8 +15,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/netbirdio/netbird/releases/download/v0.85.1/netbird_0.85.1_windows_amd64_signed.tar.gz",
-            "hash": "d664ee65baf6ec15abc907e93617a8c946f480fe5921dcaa04587b4290c23fc8"
+            "url": "https://github.com/netbirdio/netbird/releases/download/v0.85.2/netbird_0.85.2_windows_amd64_signed.tar.gz",
+            "hash": "caec5f1b2ccc2bd63f32e33f05a2830eb68c26dd186604357f4a115241d66792"
         }
     },
     "checkver": {
